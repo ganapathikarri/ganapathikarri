@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Lakshmi Ganapathi 👋
 
-<!--
-**ganapathikarri/ganapathikarri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Java Backend Developer
+- Spring Boot Developer
+- SQL & Database Enthusiast
+- Learning System Design & Microservices
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java
+Spring Boot
+MySQL
+REST APIs
+JWT
+React
+Git
+GitHub
+
+## Projects
+
+### E-Commerce Application
+- JWT Authentication
+- Role Based Authorization
+- Product Management
+- Order Management
+
+### Hotel Management System
+- Customer Booking
+- Room Management
+- Admin Dashboard
+
+## Contact
+
+Email: karrinani346@gmail.com
